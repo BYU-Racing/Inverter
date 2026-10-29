@@ -1,4 +1,5 @@
 # Inverter Project Code for ECEn 446
+## --This is not the Capstone Inverter code, this is now used for STM32G474 experiments.
 
 ### Commands to run the code
 Build the code: `make -j`\
